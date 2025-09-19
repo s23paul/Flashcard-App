@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Biology Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Flashcard Title -->
+    <div class="top-bar">
+      <a href="biology-flashcard-sidebar.html" class="icon-square"></a>
+      <div class="title">Biology</div>
+    </div>
+
+    <!-- Flashcard 1 -->
+    <div id="card1" class="card active">
+      <h2>What is photosynthesis?</h2>
+      <button class="show-answer-btn" data-card="1">Show answer</button>
+      <div class="red-box">
+        <img src="biology_q1.png" alt="Photosynthesis process diagram">
+      </div>
+      <div id="answer1" class="answer">
+        <p>The process by which green plants use sunlight to convert water and carbon dioxide into glucose and oxygen.
+        </p>
+      </div>
+      <div class="action-buttons">
+        <button class="btn-known" data-next="2">Mark as known</button>
+        <button class="btn-unknown" data-next="2">Mark as unknown</button>
+      </div>
+    </div>
+
+    <!-- Flashcard 2 -->
+    <div id="card2" class="card">
+      <h2>Define osmosis</h2>
+      <button class="show-answer-btn" data-card="2">Show answer</button>
+      <div class="red-box">
+        <img src="biology_q2.png" alt="Osmosis process diagram">
+      </div>
+      <div id="answer2" class="answer">
+        <p>The movement of water molecules across a semipermeable membrane from a region of low solute concentration to
+          high solute concentration.</p>
+      </div>
+      <div class="action-buttons">
+        <button class="btn-known" data-next="3">Mark as known</button>
+        <button class="btn-unknown" data-next="3">Mark as unknown</button>
+      </div>
+    </div>
+
+    <!-- Flashcard 3 -->
+    <div id="card3" class="card">
+      <h2>What are mitochondria?</h2>
+      <button class="show-answer-btn" data-card="3">Show answer</button>
+      <div class="red-box">
+        <img src="biology_q3.png" alt="Mitochondria structure diagram">
+      </div>
+      <div id="answer3" class="answer">
+        <p>Organelles known as the powerhouses of the cell, converting glucose into ATP through cellular respiration.
+        </p>
+      </div>
+      <div class="action-buttons">
+        <button class="btn-known" data-next="4">Mark as known</button>
+        <button class="btn-unknown" data-next="4">Mark as unknown</button>
+      </div>
+    </div>
+
+    <!-- Flashcard 4 -->
+    <div id="card4" class="card">
+      <h2>What is DNA?</h2>
+      <button class="show-answer-btn" data-card="4">Show answer</button>
+      <div class="red-box">
+        <img src="biology_q4.png" alt="DNA structure diagram">
+      </div>
+      <div id="answer4" class="answer">
+        <p>Deoxyribonucleic acid, the molecule that carries genetic information in all living organisms.</p>
+      </div>
+      <div class="action-buttons">
+        <button class="btn-known" data-next="1">Restart</button>
+        <button class="btn-unknown" data-next="1">Restart</button>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <div class="nav-bar">
+      <a href="index.html">
+        <div class="nav-icon"></div>
+      </a>
+      <a href="sources.html">
+        <div class="nav-icon"></div>
+      </a>
+      <a href="about.html">
+        <div class="nav-icon"></div>
+      </a>
+      <a href="wip.html">
+        <div class="nav-icon"></div>
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Link to JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
